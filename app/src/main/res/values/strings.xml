@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">dilingual</string>
+    <string name="easy">Basit</string>
+    <string name="medium">Orta</string>
+    <string name="hard">Zor</string>
+    <string name="marked_words">İşaretlenen Kelimeler</string>
+    <string name="select_difficulty">Zorluk Seçin</string>
+</resources>

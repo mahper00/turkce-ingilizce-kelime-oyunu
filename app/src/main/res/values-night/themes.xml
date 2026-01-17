@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.mobildeneme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimaryDark</item>
+
+        <!-- colorBackground kaldırıldı çünkü sabit bir renk kullanıyorsun -->
+        <item name="colorOnBackground">#000000</item> <!-- İsteğe göre ayarlayabilirsin -->
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497852110111",
+    "project_id": "mobildeneme-82ccc",
+    "storage_bucket": "mobildeneme-82ccc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497852110111:android:14b5eb048c08bb2f5b8c2a",
+        "android_client_info": {
+          "package_name": "com.example.mobildeneme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFVg2iqzjr50oTlCW__JPtY07QlVL-Twg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

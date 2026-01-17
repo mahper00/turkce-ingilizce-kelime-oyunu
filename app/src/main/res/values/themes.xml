@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.mobildeneme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimaryDark</item>
+
+        <!-- colorBackground satırı kaldırıldı -->
+        <item name="colorOnBackground">#000000</item>
+    </style>
+</resources>
+
+
